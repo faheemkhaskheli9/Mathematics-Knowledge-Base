@@ -11,3 +11,9 @@
 - [Gradient descent](optimization/gradient-descent.md) — gradient, descent, learning, rate, loss, convex, optimization
 - [Numerical integration and error](numerical-methods/numerical-integration-and-error.md) — numerical, trapezoid, approximation, discretization
 - [Graphs and shortest paths](discrete-mathematics/graphs-and-shortest-paths.md) — graph, vertices, edges, shortest, path, dijkstra
+
+## Next-phase topics
+
+- [Least squares and projections](linear-algebra/least-squares-and-projections.md) — least, squares, regression, projection, residual
+- [First order differential equations](calculus/first-order-differential-equations.md) — differential, equations, ode, initial, value, euler, exponential
+- [Bias variance and regression evaluation](statistics/bias-variance-and-regression-evaluation.md) — bias, variance, regression, evaluation, heldout, prediction

@@ -40,3 +40,9 @@ Browse the [public knowledge base directory](https://github.com/faheemkhaskheli9
 - Run standalone examples from [simulations](simulations/README.md).
 - Validate: `python -m unittest discover -v`.
 - Cross-domain catalog: [https://github.com/faheemkhaskheli9/KnowledgeBase](https://github.com/faheemkhaskheli9/KnowledgeBase).
+
+## Next-phase topics
+
+- [Least squares and projections](linear-algebra/least-squares-and-projections.md) — least, squares, regression, projection, residual
+- [First order differential equations](calculus/first-order-differential-equations.md) — differential, equations, ode, initial, value, euler, exponential
+- [Bias variance and regression evaluation](statistics/bias-variance-and-regression-evaluation.md) — bias, variance, regression, evaluation, heldout, prediction

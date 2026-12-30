@@ -151,5 +151,59 @@
     "sources": [
       "https://openstax.org/student-hub"
     ]
+  },
+  {
+    "id": "least-squares-and-projections",
+    "title": "Least squares and projections",
+    "path": "linear-algebra/least-squares-and-projections.md",
+    "domain": "linear-algebra",
+    "tags": [
+      "least",
+      "squares",
+      "regression",
+      "projection",
+      "residual"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-16-projection-matrices-and-least-squares/"
+    ]
+  },
+  {
+    "id": "first-order-differential-equations",
+    "title": "First order differential equations",
+    "path": "calculus/first-order-differential-equations.md",
+    "domain": "calculus",
+    "tags": [
+      "differential",
+      "equations",
+      "ode",
+      "initial",
+      "value",
+      "euler",
+      "exponential"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://ocw.mit.edu/courses/es-1803-differential-equations-spring-2024/mites_1803_s24_topic11.pdf"
+    ]
+  },
+  {
+    "id": "bias-variance-and-regression-evaluation",
+    "title": "Bias variance and regression evaluation",
+    "path": "statistics/bias-variance-and-regression-evaluation.md",
+    "domain": "statistics",
+    "tags": [
+      "bias",
+      "variance",
+      "regression",
+      "evaluation",
+      "heldout",
+      "prediction"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://stat154.berkeley.edu/fall-2025/lectures/unit3/unit3_biasvar.html"
+    ]
   }
 ]
