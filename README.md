@@ -1,6 +1,6 @@
 # Mathematics Knowledge Base
 
-A planned educational reference for mathematics, mathematical modeling and computational problem solving, intended for students, researchers, engineers and AI agents.
+An educational reference for mathematics, mathematical modeling and computational problem solving, intended for students, researchers, engineers and AI agents.
 
 ## Planned study areas
 
@@ -10,7 +10,7 @@ A planned educational reference for mathematics, mathematical modeling and compu
 - Discrete mathematics, combinatorics, graph theory and mathematical logic
 - Numerical methods, optimization, scientific computing and mathematical simulations
 
-The repository is at the planning stage; these are intended areas, not completed lessons or verified implementations. Future contributions should include source-cited explanations, worked examples, standalone Python implementations where appropriate, and tests.
+The planned scope is broader than the initial draft collection. Future contributions should include source-cited explanations, worked examples, standalone Python implementations where appropriate, and tests.
 
 ## Related knowledge bases
 
@@ -20,3 +20,23 @@ The repository is at the planning stage; these are intended areas, not completed
 - [Scientific research methods](https://github.com/faheemkhaskheli9/Scientific-Research-Knowledge-Base)
 
 Browse the [public knowledge base directory](https://github.com/faheemkhaskheli9/KnowledgeBase).
+
+## Topics
+
+- [Logic and proof](foundations/logic-and-proof.md) — logic, deduction, proof, counterexample
+- [Vectors and matrices](linear-algebra/vectors-and-matrices.md) — vector, matrix, dot, product, linear, algebra
+- [Eigenvalues and eigenvectors](linear-algebra/eigenvalues-and-eigenvectors.md) — eigenvalue, eigenvector, diagonalization, pca
+- [Derivatives and integrals](calculus/derivatives-and-integrals.md) — derivative, calculus, integral, rate, area
+- [Conditional probability and Bayes rule](probability/conditional-probability-and-bayes-rule.md) — probability, bayes, conditional, independence
+- [Sampling and uncertainty](statistics/sampling-and-uncertainty.md) — sampling, estimation, confidence, interval, variance
+- [Gradient descent](optimization/gradient-descent.md) — gradient, descent, learning, rate, loss, convex, optimization
+- [Numerical integration and error](numerical-methods/numerical-integration-and-error.md) — numerical, trapezoid, approximation, discretization
+- [Graphs and shortest paths](discrete-mathematics/graphs-and-shortest-paths.md) — graph, vertices, edges, shortest, path, dijkstra
+
+## Use
+
+- Read [AGENTS.md](AGENTS.md), [INDEX.md](INDEX.md), or [index.json](index.json).
+- Search offline: `python kb.py search "query"`. Read: `python kb.py read TOPIC-ID`.
+- Run standalone examples from [simulations](simulations/README.md).
+- Validate: `python -m unittest discover -v`.
+- Cross-domain catalog: [https://github.com/faheemkhaskheli9/KnowledgeBase](https://github.com/faheemkhaskheli9/KnowledgeBase).

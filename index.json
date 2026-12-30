@@ -1,0 +1,155 @@
+[
+  {
+    "id": "logic-and-proof",
+    "title": "Logic and proof",
+    "path": "foundations/logic-and-proof.md",
+    "domain": "foundations",
+    "tags": [
+      "logic",
+      "deduction",
+      "proof",
+      "counterexample"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://openstax.org/student-hub"
+    ]
+  },
+  {
+    "id": "vectors-and-matrices",
+    "title": "Vectors and matrices",
+    "path": "linear-algebra/vectors-and-matrices.md",
+    "domain": "linear-algebra",
+    "tags": [
+      "vector",
+      "matrix",
+      "dot",
+      "product",
+      "linear",
+      "algebra"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/"
+    ]
+  },
+  {
+    "id": "eigenvalues-and-eigenvectors",
+    "title": "Eigenvalues and eigenvectors",
+    "path": "linear-algebra/eigenvalues-and-eigenvectors.md",
+    "domain": "linear-algebra",
+    "tags": [
+      "eigenvalue",
+      "eigenvector",
+      "diagonalization",
+      "pca"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/"
+    ]
+  },
+  {
+    "id": "derivatives-and-integrals",
+    "title": "Derivatives and integrals",
+    "path": "calculus/derivatives-and-integrals.md",
+    "domain": "calculus",
+    "tags": [
+      "derivative",
+      "calculus",
+      "integral",
+      "rate",
+      "area"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://openstax.org/student-hub"
+    ]
+  },
+  {
+    "id": "conditional-probability-and-bayes-rule",
+    "title": "Conditional probability and Bayes rule",
+    "path": "probability/conditional-probability-and-bayes-rule.md",
+    "domain": "probability",
+    "tags": [
+      "probability",
+      "bayes",
+      "conditional",
+      "independence"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction"
+    ]
+  },
+  {
+    "id": "sampling-and-uncertainty",
+    "title": "Sampling and uncertainty",
+    "path": "statistics/sampling-and-uncertainty.md",
+    "domain": "statistics",
+    "tags": [
+      "sampling",
+      "estimation",
+      "confidence",
+      "interval",
+      "variance"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction"
+    ]
+  },
+  {
+    "id": "gradient-descent",
+    "title": "Gradient descent",
+    "path": "optimization/gradient-descent.md",
+    "domain": "optimization",
+    "tags": [
+      "gradient",
+      "descent",
+      "learning",
+      "rate",
+      "loss",
+      "convex",
+      "optimization"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://www.ocw.mit.edu/courses/6-251j-introduction-to-mathematical-programming-fall-2009/"
+    ]
+  },
+  {
+    "id": "numerical-integration-and-error",
+    "title": "Numerical integration and error",
+    "path": "numerical-methods/numerical-integration-and-error.md",
+    "domain": "numerical-methods",
+    "tags": [
+      "numerical",
+      "trapezoid",
+      "approximation",
+      "discretization"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://openstax.org/student-hub"
+    ]
+  },
+  {
+    "id": "graphs-and-shortest-paths",
+    "title": "Graphs and shortest paths",
+    "path": "discrete-mathematics/graphs-and-shortest-paths.md",
+    "domain": "discrete-mathematics",
+    "tags": [
+      "graph",
+      "vertices",
+      "edges",
+      "shortest",
+      "path",
+      "dijkstra"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://openstax.org/student-hub"
+    ]
+  }
+]
